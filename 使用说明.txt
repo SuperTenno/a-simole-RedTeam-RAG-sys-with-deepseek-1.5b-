@@ -1,0 +1,23 @@
+
+这是一个轻量级的RAG系统用于安全红队知识库搭建
+
+使用了deepseek 1.5b 本地大模型作为本地LLM,你可以采用更大参数的模型，修改代码里的配置区参数即可
+
+采用Chroma向量库，对于小于100000tokens的知识库可以较好匹配
+
+需要搭配ollama使用，采用本地默认管理端口，运行程序前部署适合的本地大模型
+
+md_convert是一个简易开发的不成熟的md文件转换器，用于把pdf等原始文件转换为对大模型友好的markdown文件
+
+
+
+A Simple RAG System for Security Red Team Knowledge Base
+
+This is a lightweight Retrieval-Augmented Generation (RAG) system designed for building a security red team knowledge base.
+Local LLM:​ Utilizes the DeepSeek 1.5B​ model via Ollama for local inference. You can switch to larger parameter models by modifying the configuration section in the code.
+
+Vector Store:​ Uses ChromaDB, which performs well for knowledge bases with fewer than 100,000 tokens.
+
+Environment Requirements:​ Requires Ollama​ to be running locally on the default management port. Please deploy the appropriate local model before launching the application.
+
+Utility Tool:​ Includes md_convert, a simple (and somewhat rudimentary) Markdown converter designed to transform raw files (like PDFs) into LLM-friendly Markdown format.
